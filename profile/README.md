@@ -40,7 +40,8 @@ A global ecosystem where data-driven collaboration happens securely — organiza
 
 | Product | URL | Description |
 | :--- | :--- | :--- |
-| **Compliance Dashboard** | https://compliance.indoscient.in | DPDP Act compliance automation tools |
+| **Privacy-first Infrastructure** | https://privacy.indoscient.in | Building toward zero-knowledge privacy engineering for data insight sharing | 
+| **Indoscient Compliance Platform** | https://compliance.indoscient.in | A DPDPA-first, GDPR-aligned architecture for modern privacy governance |
 | **App Portal** | https://app.indoscient.in | Secure web products and application delivery |
 
 ---
@@ -80,8 +81,9 @@ A global ecosystem where data-driven collaboration happens securely — organiza
 
 ### 🤝 Our Ecosystem
 
-- **INDOSCIENT** — Compliance Consultancy (https://www.indoscient.in)
-- **Compliance Dashboard** — DPDP Act Tools (https://compliance.indoscient.in)
+- **INDOSCIENT** — Privacy Engineering firm (https://www.indoscient.in)
+- **Privacy-first Infrastructure** - Zero-knowledge, user-controlled cryptography (https://privacy.indoscient.in)
+- **Indoscient Compliance Platform** — DPDPA-first platform aligned with global privacy standards (https://compliance.indoscient.in)
 - **App Portal** — Secure Applications (https://app.indoscient.in)
 
 ---
